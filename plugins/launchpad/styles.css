@@ -1,0 +1,33 @@
+.launchpad-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--lp-cols, 4), minmax(0, 1fr));
+  gap: 7px;
+}
+.launchpad-tile {
+  padding: 10px 4px;
+  text-align: center;
+  cursor: pointer;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.launchpad-tile:hover,
+.launchpad-tile:focus-visible {
+  background: var(--background-modifier-hover);
+  border-color: var(--interactive-accent);
+  outline: none;
+}
+.launchpad-icon {
+  font-size: 1.6em;
+  line-height: 1.2;
+}
+.launchpad-title {
+  font-size: 0.85em;
+  font-weight: 600;
+  word-break: break-word;
+}
+.launchpad-desc {
+  font-size: 0.72em;
+  color: var(--text-muted);
+}

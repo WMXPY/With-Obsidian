@@ -1,0 +1,35 @@
+{
+  "name": "@with-obsidian/root",
+  "private": true,
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=24.17.0 <25"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "validate": "pnpm build && pnpm test && pnpm version:dry-run",
+    "changeset": "node scripts/release/version.mjs add",
+    "version:dry-run": "node scripts/release/version.mjs plan",
+    "version:packages": "node scripts/release/version.mjs apply",
+    "sort-all": "node scripts/maintenance/organize.mjs sort-all",
+    "sort-workspace": "node scripts/maintenance/organize.mjs sort-workspace",
+    "sort-dependencies": "node scripts/maintenance/organize.mjs sort-dependencies",
+    "cloc": "node scripts/maintenance/organize.mjs cloc",
+    "refresh-cloc": "node scripts/maintenance/organize.mjs refresh-cloc",
+    "comment": "node scripts/maintenance/organize.mjs comment",
+    "sort": "pnpm sort-all",
+    "organize": "pnpm sort-all && pnpm refresh-cloc && pnpm comment && prettier --write \"plugins/*/src/**/*.js\" \"plugins/*/styles.css\" \"shared/**/*.js\" \"scripts/**/*.mjs\" \"tests/**/*.mjs\"",
+    "depcheck": "pnpm outdated -r",
+    "update-all": "node scripts/maintenance/update.mjs update-all",
+    "update-dependencies": "node scripts/maintenance/update.mjs update-dependencies",
+    "update-self": "node scripts/maintenance/update.mjs update-self",
+    "ud": "node scripts/maintenance/update.mjs ud",
+    "iud": "node scripts/maintenance/update.mjs iud"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0",
+    "prettier": "^3.7.0",
+    "yaml": "^2.8.0"
+  }
+}

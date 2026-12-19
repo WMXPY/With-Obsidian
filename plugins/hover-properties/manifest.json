@@ -1,0 +1,9 @@
+{
+  "id": "hover-properties",
+  "name": "Hover Properties",
+  "version": "1.2.0",
+  "minAppVersion": "1.5.12",
+  "description": "Hover a [[link]] to see only the target note\u2019s properties (frontmatter). Hidden while Ctrl/Cmd is held so the native page preview can take over.",
+  "author": "Meng",
+  "isDesktopOnly": false
+}

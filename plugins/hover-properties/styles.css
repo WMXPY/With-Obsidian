@@ -1,0 +1,31 @@
+.hover-props-tip {
+  position: fixed;
+  pointer-events: none;
+  z-index: 10000;
+  max-width: min(420px, 94vw);
+  max-height: 85vh;
+  overflow: hidden;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-s);
+  font-size: var(--font-ui-small);
+  overflow-wrap: anywhere;
+}
+.hover-props-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.hover-props-key {
+  color: var(--text-muted);
+  padding-right: 12px;
+  vertical-align: top;
+}
+.hover-props-chip {
+  display: inline-block;
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 2px 6px;
+  margin: 1px;
+}

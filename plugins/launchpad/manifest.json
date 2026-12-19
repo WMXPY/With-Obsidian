@@ -1,0 +1,9 @@
+{
+  "id": "launchpad",
+  "name": "Launchpad",
+  "version": "1.2.0",
+  "minAppVersion": "1.5.12",
+  "description": "Quick-link launchpad built from a Markdown note.",
+  "author": "Meng",
+  "isDesktopOnly": false
+}

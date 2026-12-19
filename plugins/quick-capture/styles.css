@@ -1,0 +1,22 @@
+.qc-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.qc-form label,
+.qc-form input:not([type="checkbox"]),
+.qc-form textarea {
+  display: block;
+  width: 100%;
+  margin: 6px 0 12px;
+}
+.qc-form {
+  margin-top: 18px;
+}
+.qc-form textarea {
+  min-height: 9em;
+  resize: vertical;
+}
+.qc-form input[type="checkbox"] {
+  margin-left: 10px;
+}

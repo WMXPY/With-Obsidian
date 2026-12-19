@@ -1,0 +1,9 @@
+{
+  "id": "daily-note-nav",
+  "name": "Daily Note Nav",
+  "version": "1.2.0",
+  "minAppVersion": "1.5.12",
+  "description": "Previous / next / today buttons in the header of daily notes to move between dates.",
+  "author": "Meng",
+  "isDesktopOnly": false
+}

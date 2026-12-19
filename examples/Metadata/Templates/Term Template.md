@@ -1,0 +1,4 @@
+---
+Full Term:
+Meaning:
+---

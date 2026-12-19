@@ -1,0 +1,9 @@
+{
+  "id": "todo-panel",
+  "name": "Todo Panel",
+  "version": "1.4.0",
+  "minAppVersion": "1.5.12",
+  "description": "Open tasks, ticket workflow, support documents, dated updates and daily standups.",
+  "author": "Meng",
+  "isDesktopOnly": false
+}
