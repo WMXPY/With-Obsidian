@@ -28,7 +28,7 @@
     "iud": "node scripts/maintenance/update.mjs iud"
   },
   "devDependencies": {
-    "esbuild": "^0.27.0",
+    "esbuild": "^0.28.1",
     "prettier": "^3.7.0",
     "yaml": "^2.8.0"
   }
